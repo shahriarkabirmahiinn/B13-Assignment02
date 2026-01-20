@@ -6,15 +6,16 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: #1a0b2e;
-            color: #fff;
+            background: #1A0B2E;
+            color: #FFFFFF;
             overflow-x: hidden;
         }
 
-        .container {
+        .container {            
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 20px;
+            
         }
 
         /* Navigation */
@@ -44,7 +45,7 @@
         }
 
         .nav-links a {
-            color: #fff;
+            color: #FFFFFF;
             text-decoration: none;
             transition: color 0.3s;
         }
@@ -55,7 +56,7 @@
 
         .subscribe-btn {
             background: linear-gradient(135deg, #ff0080, #ff8c00);
-            color: #fff;
+            color: #FFFFFF;
             padding: 10px 25px;
             border-radius: 25px;
             text-decoration: none;
@@ -68,6 +69,7 @@
 
         /* Hero Section */
         .hero {
+            
             text-align: center;
             padding: 80px 0;
             position: relative;
@@ -103,47 +105,7 @@
             50% { height: 60px; }
         }
 
-        .mic-icon {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 150px;
-            height: 150px;
-            background: linear-gradient(135deg, #ff0080, #ff8c00, #ffed00);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            animation: pulse 2s ease-in-out infinite;
-            z-index: 2;
-        }
-
-        @keyframes pulse {
-            0%, 100% { transform: translate(-50%, -50%) scale(1); }
-            50% { transform: translate(-50%, -50%) scale(1.05); }
-        }
-
-        .mic-icon::before {
-            content: '';
-            width: 40px;
-            height: 60px;
-            background: #1a0b2e;
-            border-radius: 20px 20px 0 0;
-            position: relative;
-        }
-
-        .mic-icon::after {
-            content: '';
-            position: absolute;
-            width: 50px;
-            height: 50px;
-            border: 4px solid #1a0b2e;
-            border-radius: 50%;
-            top: 55%;
-        }
-
-        .live-badge {
+        .New-badge {
             position: absolute;
             top: 20px;
             right: 50%;
@@ -168,7 +130,7 @@
         }
 
         .hero p {
-            color: #b8b8b8;
+            color:#B8B8B8;
             margin-bottom: 30px;
             font-size: 18px;
         }
@@ -182,7 +144,7 @@
 
         .btn-primary {
             background: linear-gradient(135deg, #ff0080, #ff8c00);
-            color: #fff;
+            color: #FFFFFF;
             padding: 15px 35px;
             border-radius: 30px;
             text-decoration: none;
@@ -191,17 +153,17 @@
 
         .btn-secondary {
             background: transparent;
-            color: #00ffcc;
+            color: #00FFCC;
             padding: 15px 35px;
-            border: 2px solid #00ffcc;
+            border: 2px solid #00FFCC;
             border-radius: 30px;
             text-decoration: none;
             transition: all 0.3s;
         }
 
         .btn-secondary:hover {
-            background: #00ffcc;
-            color: #1a0b2e;
+            background: #00FFCC;
+            color: #1A0B2E;
         }
 
         /* About Section */
@@ -219,7 +181,7 @@
         }
 
         .about p {
-            color: #b8b8b8;
+            color: #B8B8B8;
             max-width: 800px;
             margin: 10px auto;
             line-height: 1.8;
@@ -255,7 +217,7 @@
         }
 
         .stat-label {
-            color: #b8b8b8;
+            color: #B8B8B8;
             text-transform: uppercase;
             font-size: 14px;
             margin-top: 10px;
@@ -302,7 +264,7 @@
         }
 
         .feature-card p {
-            color: #b8b8b8;
+            color: #B8B8B8;
             line-height: 1.6;
         }
 
@@ -353,7 +315,7 @@
             align-items: center;
             justify-content: center;
             font-size: 24px;
-            color: #ff0080;
+            color: #FF0080;
             cursor: pointer;
             transition: transform 0.3s;
         }
@@ -372,13 +334,13 @@
         }
 
         .episode-content p {
-            color: #b8b8b8;
+            color: #B8B8B8;
             font-size: 14px;
             margin-bottom: 15px;
         }
 
         .episode-duration {
-            color: #00ffcc;
+            color: #00FFCC;
             font-size: 14px;
             display: flex;
             align-items: center;
@@ -425,7 +387,7 @@
         }
 
         .host-info p {
-            color: #b8b8b8;
+            color: #B8B8B8;
             line-height: 1.6;
             margin-bottom: 15px;
         }
@@ -479,13 +441,13 @@
         }
 
         .footer-links a {
-            color: #b8b8b8;
+            color: #B8B8B8;
             text-decoration: none;
             transition: color 0.3s;
         }
 
         .footer-links a:hover {
-            color: #00ffcc;
+            color: #00FFCC;
         }
 
         .copyright {
@@ -504,7 +466,7 @@
         .menu-toggle span {
             width: 25px;
             height: 3px;
-            background: #fff;
+            background: #FFFFFF;
             transition: 0.3s;
         }
 
